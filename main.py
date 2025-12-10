@@ -1,5 +1,5 @@
 #ask user for input for a csv file 
-from cleaner import load_csv, clean_data, save_cleaned_csv
+from cleaner import load_csv, clean_data, save_cleaned_csv, summarize_data
 
 def main(): 
     #asking user for csv file path 
@@ -14,6 +14,8 @@ def main():
     original_row_count = len(loaded_data)
     #Clean the data 
     cleaned_data = clean_data(loaded_data) #store the cleaned data in cleaned_data
+    #summarise the data 
+    summarize_data(cleaned_data)
     #Save the cleaned data 
     success = save_cleaned_csv(user_in_path, cleaned_data)
     #sumary 
